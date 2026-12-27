@@ -1,14 +1,13 @@
 # Portfolio — M. Zainul Arifin
 
-Personal portfolio website built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, and **lucide-react**.
+Responsive multi-page personal portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS v4**, and Google Font **Outfit**.
 
-## Features
-- Light / dark theme toggle with `localStorage` persistence
-- Responsive hero with portrait, verified metrics, and downloadable ATS CV (`public/CV_ATS_M_Zainul_Arifin.pdf`)
-- Interactive project filter (`All`, `Web / Full-Stack`, `AI & Mobile`, `Systems & IoT`)
-- Image switcher for SmartTrafficWatch architecture & mobile UI screenshots
-- Case study modal with problem, solution, engineering highlights, and metrics
-- Experience, education, IEEE ICOSNIKOM 2026 publication, certifications, and copy-to-clipboard email
+## Pages
+- `/` — Home (hero with animated organic blob portrait & quick CTAs)
+- `/about` — Journey, Experience & Bootcamp, Education & ICOSNIKOM 2026 publication, Skills, Certifications, Community
+- `/projects` — Selected Works with real project screenshots (`SmartTrafficWatch`, `VideoBelajar`, `Employee To-Do List`) & category filter
+- `/resume` — Embedded PDF preview & direct download (`CV_ATS_M_Zainul_Arifin.pdf`)
+- `/contact` — Contact info cards (click-to-copy email) & quick message form
 
 ## Local Development
 
@@ -17,9 +16,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
-
-## Build & Verify
+## Verify & Build
 
 ```bash
 npm run lint
@@ -27,6 +24,6 @@ npm run build
 ```
 
 ## Deploy to Vercel
-1. Push this `portfolio/` folder to a new GitHub repository (e.g. `portfolio-mzarifin`).
-2. Import the repository at [vercel.com/new](https://vercel.com/new) (Framework Preset: **Next.js**).
-3. Click **Deploy** — zero environment variables required.
+1. Push `portfolio/` to a GitHub repository.
+2. Import it at [vercel.com/new](https://vercel.com/new) (Framework Preset: **Next.js**).
+3. Click **Deploy** (no environment variables required).

@@ -1,13 +1,45 @@
+import { Mail } from "lucide-react";
+import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 import { SITE_CONFIG } from "@/data/portfolio";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-slate-200 bg-white py-8 dark:border-slate-800 dark:bg-slate-950">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8 dark:text-slate-400">
-        <p>
-          © 2026 <span className="font-semibold text-slate-800 dark:text-slate-200">{SITE_CONFIG.name}</span>. Built with Next.js, TypeScript & Tailwind CSS.
-        </p>
-        <p className="font-mono">{SITE_CONFIG.location}</p>
+    <footer
+      className="border-t"
+      style={{
+        borderColor: "var(--nav-border)",
+        color: "var(--text-muted)",
+      }}
+    >
+      <div className="mx-auto flex w-full max-w-[1200px] flex-col-reverse items-center justify-between gap-4 px-6 py-5 text-sm sm:flex-row sm:px-8">
+        <p>© 2026 {SITE_CONFIG.name}. All rights reserved.</p>
+        <div className="flex items-center gap-5">
+          <a
+            href={SITE_CONFIG.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            className="transition duration-200 hover:-translate-y-0.5 hover:text-[var(--text-main)]"
+          >
+            <GitHubIcon className="h-5 w-5" />
+          </a>
+          <a
+            href={SITE_CONFIG.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className="transition duration-200 hover:-translate-y-0.5 hover:text-[var(--text-main)]"
+          >
+            <LinkedInIcon className="h-5 w-5" />
+          </a>
+          <a
+            href={`mailto:${SITE_CONFIG.email}`}
+            aria-label="Email"
+            className="transition duration-200 hover:-translate-y-0.5 hover:text-[var(--text-main)]"
+          >
+            <Mail className="h-5 w-5" />
+          </a>
+        </div>
       </div>
     </footer>
   );
