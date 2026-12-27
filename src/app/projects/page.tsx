@@ -6,7 +6,7 @@ import { ChevronDown, ExternalLink } from "lucide-react";
 import { GitHubIcon } from "@/components/BrandIcons";
 import { OTHER_PROJECTS, PROJECTS, type Project, type ProjectCategory } from "@/data/portfolio";
 
-const CATEGORIES: ProjectCategory[] = ["All", "Web", "AI & Mobile"];
+const CATEGORIES: ProjectCategory[] = ["All", "Web", "AI & Mobile", "IoT & Hardware"];
 
 function ProjectCard({ project }: { project: Project }) {
   const [imgIndex, setImgIndex] = useState(0);
@@ -28,7 +28,11 @@ function ProjectCard({ project }: { project: Project }) {
           fill
           loading="eager"
           className={`transition-transform duration-500 group-hover:scale-105 ${
-            current.fit === "contain" ? "object-contain bg-white p-1.5" : "object-cover object-top"
+            current.fit === "contain"
+              ? current.src.includes("pengmas-dashboard")
+                ? "bg-[#0b1120] object-contain p-2"
+                : "bg-white object-contain p-1.5"
+              : "object-cover object-top"
           }`}
         />
         <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/55 opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:pointer-events-auto group-hover:opacity-100">
@@ -234,7 +238,7 @@ export default function ProjectsPage() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
         {filtered.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

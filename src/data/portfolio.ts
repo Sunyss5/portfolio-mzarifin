@@ -1,4 +1,4 @@
-export type ProjectCategory = "All" | "Web" | "AI & Mobile";
+export type ProjectCategory = "All" | "Web" | "AI & Mobile" | "IoT & Hardware";
 
 export interface ProjectImage {
   src: string;
@@ -134,13 +134,44 @@ export const PROJECTS: Project[] = [
       },
     ],
   },
+  {
+    id: "smart-pju-pengmas",
+    title: "Smart PJU & Air Quality Monitor",
+    category: "IoT & Hardware",
+    period: "May – Dec 2024",
+    role: "PENS Community Service · Air Quality Sensor Team",
+    summary:
+      "Multidisciplinary Keputih Smart City community service across 6 PENS departments deploying solar-powered Smart PJU and real-time environmental monitoring at two public sites. Focused on testing, calibrating, installing, and maintaining the 7-parameter air quality sensor.",
+    metrics: "7 Air Parameters · 2 Keputih Sites · Live Web Dashboard",
+    details: [
+      "Tested and calibrated a multi-in-one gas and air quality sensor covering CO2, O2, O3, NO2, SO2, PM2.5, and PM10.",
+      "Installed and maintained solar-powered Smart PJU poles at Simpang 5 Jl. Keputih and in front of the Keputih Village Office.",
+      "Validated real-time environmental telemetry streaming to the public dashboard (desabinaan.pens.ac.id/dashboard).",
+    ],
+    tags: ["IoT", "Air Quality Sensors", "Calibration", "Smart PJU", "Solar Power"],
+    liveUrl: "https://desabinaan.pens.ac.id/dashboard",
+    images: [
+      {
+        src: "/images/pengmas-dashboard.jpg",
+        alt: "Smart PJU live air quality dashboard showing CO2, O2, O3, NO2, SO2, PM2.5, and PM10 readings",
+        label: "Dashboard",
+        fit: "contain",
+      },
+      {
+        src: "/images/pengmas-3d.jpg",
+        alt: "3D design of solar-powered Smart PJU poles and mounted environmental sensors",
+        label: "3D Design",
+        fit: "contain",
+      },
+    ],
+  },
 ];
 
 export const OTHER_PROJECTS = [
   {
     year: "2023 – 2024",
-    title: "IoT Monitoring & Early Warning Systems",
-    desc: "Room temperature/humidity monitor (DHT11/DHT22), genset fuel-level alarm, and Arduino air quality monitor built in C/C++.",
+    title: "Room Monitoring & Genset Fuel Alarm (IoT)",
+    desc: "Room temperature/humidity monitor (DHT11/DHT22) and diesel genset fuel-level early warning alarm built in C/C++ and Arduino IDE.",
   },
   {
     year: "2024 – 2025",
@@ -235,5 +266,5 @@ export const CERTIFICATIONS = [
 export const COMMUNITY_ITEMS = [
   "Expert Staff, KOMINFO Department — HIMA TELKOM PENS (2024 – 2025): digital information channels & event documentation.",
   "Head of Media & Information — DIRGANTARA PENS (2023 – 2024): led social media and digital content creation.",
-  "Committee — LKMM TD PENS 2024 & Participant — Community Service (Pengmas) Keputih, Surabaya (2024).",
+  "Air Quality Sensor Team — Smart PJU Community Service (Pengmas PENS), Keputih, Surabaya (May – Dec 2024): sensor testing, calibration, field installation, and maintenance.",
 ];
